@@ -2,7 +2,7 @@
 using namespace std;
 #include <math.h>
 
-//                                Problem 11
+//                                Problem 10
 
 // int main() {
 //     char g, y, r, command10;
